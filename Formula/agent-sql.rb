@@ -5,23 +5,23 @@ class AgentSql < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/shhac/agent-sql/releases/download/v1.21.0/agent-sql-darwin-arm64.tar.gz"
-      sha256 "8513dd3966e1916d34d7a28743ae840f268659be77a5b593615e186b28943780"
+      url "https://github.com/shhac/agent-sql/releases/download/v1.21.1/agent-sql-darwin-arm64.tar.gz"
+      sha256 "df9912cf2c20ce254d2ea82fa51bc0dd29099aba33b5409f5a1b738945a2f36e"
     end
     on_intel do
-      url "https://github.com/shhac/agent-sql/releases/download/v1.21.0/agent-sql-darwin-amd64.tar.gz"
-      sha256 "f618ea52983c2a4f2d27ac206a26d1a2790d2fb64b4197e87e18c11a78393433"
+      url "https://github.com/shhac/agent-sql/releases/download/v1.21.1/agent-sql-darwin-amd64.tar.gz"
+      sha256 "007b76061ea3bac2fcc387ec08346d5f979510165ffacfeea64292078c224108"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shhac/agent-sql/releases/download/v1.21.0/agent-sql-linux-arm64.tar.gz"
-      sha256 "41853fa612f111059f3305cacc8c1dba3c693928995f1d88dd948fe572f8f1d7"
+      url "https://github.com/shhac/agent-sql/releases/download/v1.21.1/agent-sql-linux-arm64.tar.gz"
+      sha256 "cb8f85d5bb21a2b27846e9754713ecfff7c333926450161331d744f8e64e1652"
     end
     on_intel do
-      url "https://github.com/shhac/agent-sql/releases/download/v1.21.0/agent-sql-linux-amd64.tar.gz"
-      sha256 "1ab86504328a605da0265c730de1f56f831028d4711fe053b6b89dca237a6cef"
+      url "https://github.com/shhac/agent-sql/releases/download/v1.21.1/agent-sql-linux-amd64.tar.gz"
+      sha256 "2b9a1e5e84b17e89bf4063b15c5cc90dea964f7421502db255e79fe150ca5c81"
     end
   end
 
@@ -32,7 +32,7 @@ class AgentSql < Formula
   end
 
   test do
-    assert_match "1.21.0", shell_output("#{bin}/agent-sql --version")
+    assert_match "1.21.1", shell_output("#{bin}/agent-sql --version")
     assert_match "Read-only-by-default SQL CLI", shell_output("#{bin}/agent-sql --help")
     assert_match "#compdef agent-sql", shell_output("#{bin}/agent-sql completion zsh")
   end
