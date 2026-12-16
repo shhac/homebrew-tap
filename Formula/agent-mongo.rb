@@ -5,23 +5,23 @@ class AgentMongo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/shhac/agent-mongo/releases/download/v0.15.2/agent-mongo-darwin-arm64.tar.gz"
-      sha256 "14e7b3901dee327830a33e619e9be5600f4e6826678bfe6609c327f6af4aecff"
+      url "https://github.com/shhac/agent-mongo/releases/download/v0.15.3/agent-mongo-darwin-arm64.tar.gz"
+      sha256 "8295f9c8730df5d87950df3645edac8a0e39f8fe122c05d83ce323c89ad2d98d"
     end
     on_intel do
-      url "https://github.com/shhac/agent-mongo/releases/download/v0.15.2/agent-mongo-darwin-amd64.tar.gz"
-      sha256 "da38fdb20c618b199cafc7e2d71c78614a11992123388e55a33c4c70767711b4"
+      url "https://github.com/shhac/agent-mongo/releases/download/v0.15.3/agent-mongo-darwin-amd64.tar.gz"
+      sha256 "36be1073aed78871bd474e21cd6d91de8cc84a17ec1b248515cf30350fcaba7f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shhac/agent-mongo/releases/download/v0.15.2/agent-mongo-linux-arm64.tar.gz"
-      sha256 "e43957d50860e5f5f0bce24766d318af7313af6637f33ece85001f5d8e8dfd41"
+      url "https://github.com/shhac/agent-mongo/releases/download/v0.15.3/agent-mongo-linux-arm64.tar.gz"
+      sha256 "9ee281fb2cb7420c8e844b9037d55e664e12008f5c6dcedd1719a259c79abc5c"
     end
     on_intel do
-      url "https://github.com/shhac/agent-mongo/releases/download/v0.15.2/agent-mongo-linux-amd64.tar.gz"
-      sha256 "59a026da35fd25f7fa3d6d87b0b0d87e64068c83db62c84204bb91db4e8f8c89"
+      url "https://github.com/shhac/agent-mongo/releases/download/v0.15.3/agent-mongo-linux-amd64.tar.gz"
+      sha256 "d4c3ea4cb2f49ec5ed1f70bae317609fff25ca89152034c93980054d7ac0e15d"
     end
   end
 
@@ -32,7 +32,7 @@ class AgentMongo < Formula
   end
 
   test do
-    assert_match "0.15.2", shell_output("#{bin}/agent-mongo --version")
+    assert_match "0.15.3", shell_output("#{bin}/agent-mongo --version")
     assert_match "Read-only MongoDB CLI for AI agents", shell_output("#{bin}/agent-mongo --help")
     assert_match "#compdef agent-mongo", shell_output("#{bin}/agent-mongo completion zsh")
   end
