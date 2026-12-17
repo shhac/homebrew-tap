@@ -5,23 +5,23 @@ class CrewAssistant < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/shhac/crew-assistant/releases/download/v0.75.0/crew-assistant-darwin-arm64.tar.gz"
-      sha256 "441fcda319a1a88cfc5c4498cc2372a27e7f2933c58db45e00f4149d5283b5f1"
+      url "https://github.com/shhac/crew-assistant/releases/download/v0.76.0/crew-assistant-darwin-arm64.tar.gz"
+      sha256 "bd01f0c2a25af3795032bbfd3e25f75656cc13f926fb2dda8be2afd8e24e5146"
     end
     on_intel do
-      url "https://github.com/shhac/crew-assistant/releases/download/v0.75.0/crew-assistant-darwin-amd64.tar.gz"
-      sha256 "14f28f03e1c6e7bcad76beac34f1d3d74f2fa17cfd71dabe66e0f039a42c3909"
+      url "https://github.com/shhac/crew-assistant/releases/download/v0.76.0/crew-assistant-darwin-amd64.tar.gz"
+      sha256 "b50135e020965339b73db15280e3c1565992ca6d69ca5fe4e3eb1f4a14279ade"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shhac/crew-assistant/releases/download/v0.75.0/crew-assistant-linux-arm64.tar.gz"
-      sha256 "68d83f7c13b265d6ba217f8e23ce03ae4da348cfec695286766c4b34b65139a8"
+      url "https://github.com/shhac/crew-assistant/releases/download/v0.76.0/crew-assistant-linux-arm64.tar.gz"
+      sha256 "7ec13e019d826e2af4cb22215ec303e62491df603bd99e371c3771d1b6697d02"
     end
     on_intel do
-      url "https://github.com/shhac/crew-assistant/releases/download/v0.75.0/crew-assistant-linux-amd64.tar.gz"
-      sha256 "8415756bff2fcecfa659d46b3d4632d659c0d30003d4162940c07c10822984a5"
+      url "https://github.com/shhac/crew-assistant/releases/download/v0.76.0/crew-assistant-linux-amd64.tar.gz"
+      sha256 "289a6d25026f3b1a04360a061970a2bf8b4c856d982470e8e30161ea4f8e4214"
     end
   end
 
@@ -32,7 +32,7 @@ class CrewAssistant < Formula
   end
 
   test do
-    assert_match "0.75.0", shell_output("#{bin}/crew-assistant --version")
+    assert_match "0.76.0", shell_output("#{bin}/crew-assistant --version")
     assert_match "A personal assistant that coordinates agents", shell_output("#{bin}/crew-assistant --help")
     assert_match "#compdef crew-assistant", shell_output("#{bin}/crew-assistant completion zsh")
   end
