@@ -5,23 +5,23 @@ class CrewCodeReview < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/shhac/crew-code-review/releases/download/v0.61.1/crew-code-review-darwin-arm64.tar.gz"
-      sha256 "5b85abbdaf1d85dff809c4afcf779c0c6aaae4832c2ab90ff1973120998fba68"
+      url "https://github.com/shhac/crew-code-review/releases/download/v0.62.0/crew-code-review-darwin-arm64.tar.gz"
+      sha256 "924b6f9c2ebaa2dcad55c8924ca478cdfa910601f25e484373d4ddda24b6cead"
     end
     on_intel do
-      url "https://github.com/shhac/crew-code-review/releases/download/v0.61.1/crew-code-review-darwin-amd64.tar.gz"
-      sha256 "ceef2251561198ce1b7621b677a6acfa0557998a1090087b78373c108a702ede"
+      url "https://github.com/shhac/crew-code-review/releases/download/v0.62.0/crew-code-review-darwin-amd64.tar.gz"
+      sha256 "52caf5a530f8a5c4963c7ef5e9d162675a7501235fb62a53b38145b65f9e5cd9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shhac/crew-code-review/releases/download/v0.61.1/crew-code-review-linux-arm64.tar.gz"
-      sha256 "2fcd48f8b6778828278cf448803a4a7c02d2a2e0c3e6d00f2d964ecae42fc1b4"
+      url "https://github.com/shhac/crew-code-review/releases/download/v0.62.0/crew-code-review-linux-arm64.tar.gz"
+      sha256 "d7912a632c75ad7e35e418695b1bad1a9bdf054ce9770c4f606c8b1e52c5347f"
     end
     on_intel do
-      url "https://github.com/shhac/crew-code-review/releases/download/v0.61.1/crew-code-review-linux-amd64.tar.gz"
-      sha256 "735e1cb2d3ded2c959080b06d55d27b9c9a8c01d2e4f60627bcfd1d5ec301d39"
+      url "https://github.com/shhac/crew-code-review/releases/download/v0.62.0/crew-code-review-linux-amd64.tar.gz"
+      sha256 "6ddf52a49d9f7ec0bf29d6dbac0a5b5c2199c1715bb78d2f9a237122975973fa"
     end
   end
 
@@ -32,7 +32,7 @@ class CrewCodeReview < Formula
   end
 
   test do
-    assert_match "0.61.1", shell_output("#{bin}/crew-code-review --version")
+    assert_match "0.62.0", shell_output("#{bin}/crew-code-review --version")
     assert_match "PR review queue", shell_output("#{bin}/crew-code-review --help")
     assert_match "#compdef crew-code-review", shell_output("#{bin}/crew-code-review completion zsh")
   end
