@@ -5,23 +5,23 @@ class AgentAwsConfig < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/shhac/agent-aws-config/releases/download/v0.2.0/agent-aws-config-darwin-arm64.tar.gz"
-      sha256 "c3210b9fdc183b57c549c6cd99cdaa423e9613537be35fd1eedf7e3da5e47495"
+      url "https://github.com/shhac/agent-aws-config/releases/download/v0.3.0/agent-aws-config-darwin-arm64.tar.gz"
+      sha256 "7baafa5de8efb74330c7ff8b4acfedd23403ffd12df5807b733ff35396c060ee"
     end
     on_intel do
-      url "https://github.com/shhac/agent-aws-config/releases/download/v0.2.0/agent-aws-config-darwin-amd64.tar.gz"
-      sha256 "81981eba08426530028728fb08b78b98cba59d2ee49b87624fd955a4b0e6abaf"
+      url "https://github.com/shhac/agent-aws-config/releases/download/v0.3.0/agent-aws-config-darwin-amd64.tar.gz"
+      sha256 "9f09ecf853ddfa8dcac38d3ed112a2b47f11c4564b1614df2f63eac856f6c73b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shhac/agent-aws-config/releases/download/v0.2.0/agent-aws-config-linux-arm64.tar.gz"
-      sha256 "af97b19fd33fb23e384878f0a27225df633d7d63a97a49a784ed51b450eb98d2"
+      url "https://github.com/shhac/agent-aws-config/releases/download/v0.3.0/agent-aws-config-linux-arm64.tar.gz"
+      sha256 "d088dc76bcf884dc5cd19ee6c202c7a2c5a5de47bee833fa844678b06d99cb28"
     end
     on_intel do
-      url "https://github.com/shhac/agent-aws-config/releases/download/v0.2.0/agent-aws-config-linux-amd64.tar.gz"
-      sha256 "923faa42113608f20f193244dd8692e6aeb7c1e64487f2ae63df138f2ab65129"
+      url "https://github.com/shhac/agent-aws-config/releases/download/v0.3.0/agent-aws-config-linux-amd64.tar.gz"
+      sha256 "a6e2df28e11286495e269326d515d9be726c572f0f96126a343d44c0d3f42a61"
     end
   end
 
@@ -32,7 +32,7 @@ class AgentAwsConfig < Formula
   end
 
   test do
-    assert_match "0.2.0", shell_output("#{bin}/agent-aws-config --version")
+    assert_match "0.3.0", shell_output("#{bin}/agent-aws-config --version")
     assert_match "Manage AWS profiles in ~/.aws/config", shell_output("#{bin}/agent-aws-config --help")
     assert_match "#compdef agent-aws-config", shell_output("#{bin}/agent-aws-config completion zsh")
   end
