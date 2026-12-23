@@ -12,6 +12,7 @@ brew tap shhac/tap
 
 | Formula | Description |
 |---------|-------------|
+| [agent-aws-config](https://github.com/shhac/agent-aws-config) | Manage AWS profiles in `~/.aws/config` and `~/.aws/credentials` |
 | [agent-cloudflare](https://github.com/shhac/agent-cloudflare) | Cloudflare operations CLI for AI agents |
 | [agent-dd](https://github.com/shhac/agent-dd) | Datadog triage CLI for AI agents |
 | [agent-deepweb](https://github.com/shhac/agent-deepweb) | Authenticated HTTP CLI for AI agents (curl-with-auth) |
